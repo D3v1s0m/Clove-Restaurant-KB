@@ -1,0 +1,30 @@
+Restaurant,Location,Item_Name,Category,Price,Type,Spice_Level,Jain,GST_Included,Description
+Clove Restaurant,"Anand Vihar, Chandpur",Paneer Butter Masala,North Indian,389,Veg,Medium,Yes,Yes,Paneer Butter Masala - North Indian cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Dal Makhani,North Indian,330,Veg,Mild,Yes,Yes,Dal Makhani - North Indian cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Butter Chicken,North Indian,413,Non-Veg,Mild,No,Yes,Butter Chicken - North Indian cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Chicken Tikka Masala,North Indian,448,Non-Veg,Medium,No,Yes,Chicken Tikka Masala - North Indian cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Palak Paneer,North Indian,354,Veg,Medium,Yes,Yes,Palak Paneer - North Indian cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Masala Dosa,South Indian,212,Veg,Medium,Yes,Yes,Masala Dosa - South Indian cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Hyderabadi Biryani,South Indian,531,Non-Veg,Hot,No,Yes,Hyderabadi Biryani - South Indian cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Idli Sambar,South Indian,142,Veg,Mild,Yes,Yes,Idli Sambar - South Indian cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Chicken Biryani,South Indian,472,Non-Veg,Medium,No,Yes,Chicken Biryani - South Indian cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Rava Dosa,South Indian,236,Veg,Medium,Yes,Yes,Rava Dosa - South Indian cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Hakka Noodles,Chinese,260,Veg,Medium,No,Yes,Hakka Noodles - Chinese cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Chilli Paneer,Chinese,354,Veg,Hot,No,Yes,Chilli Paneer - Chinese cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Chilli Chicken,Chinese,448,Non-Veg,Hot,No,Yes,Chilli Chicken - Chinese cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Veg Fried Rice,Chinese,236,Veg,Medium,No,Yes,Veg Fried Rice - Chinese cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Sweet & Sour Chicken,Chinese,401,Non-Veg,Mild,No,Yes,Sweet & Sour Chicken - Chinese cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Margherita Pizza,Italian,496,Veg,None,Yes,Yes,Margherita Pizza - Italian cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Chicken Alfredo Pasta,Italian,531,Non-Veg,None,No,Yes,Chicken Alfredo Pasta - Italian cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Penne Arrabbiata,Italian,413,Veg,Hot,No,Yes,Penne Arrabbiata - Italian cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Four Cheese Pizza,Italian,590,Veg,None,Yes,Yes,Four Cheese Pizza - Italian cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Chicken Pizza,Italian,567,Non-Veg,Mild,No,Yes,Chicken Pizza - Italian cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Masala Chai,Beverages,59,Veg,Mild,Yes,Yes,Masala Chai - Beverages cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Fresh Lime Soda,Beverages,94,Veg,None,Yes,Yes,Fresh Lime Soda - Beverages cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Mango Lassi,Beverages,142,Veg,None,Yes,Yes,Mango Lassi - Beverages cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Filter Coffee,Beverages,71,Veg,None,Yes,Yes,Filter Coffee - Beverages cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Fresh Orange Juice,Beverages,118,Veg,None,Yes,Yes,Fresh Orange Juice - Beverages cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Gulab Jamun,Desserts,142,Veg,None,Yes,Yes,Gulab Jamun - Desserts cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Ice Cream (Vanilla),Desserts,118,Veg,None,Yes,Yes,Ice Cream (Vanilla) - Desserts cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Kulfi,Desserts,95,Veg,None,Yes,Yes,Kulfi - Desserts cuisine
+Clove Restaurant,"Anand Vihar, Chandpur",Chocolate Brownie,Desserts,177,Veg,None,Yes,Yes,Chocolate Brownie - Desserts cuisine

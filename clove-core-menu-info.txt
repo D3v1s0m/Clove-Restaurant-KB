@@ -1,0 +1,144 @@
+# Clove Restaurant - Core Information & Menu
+Version: 1.0
+Agent: Clove Voice Concierge
+
+## 1. Restaurant Profile
+Name: Clove Restaurant
+Tagline: "Your Smart Voice Concierge - Taste the World"
+Cuisine: Multi-Cuisine (North Indian, South Indian, Chinese, Italian)
+Established: 2020
+
+Address: 42, Silk Route Lane, Anand Vihar, Chandpur, 400058, Maharashtra
+Phone: +91 99887 76655 (Main Line)
+Manager Transfer: +91 99887 76654
+WhatsApp: +91 98765 43210
+
+Hours of Operation:
+Monday to Sunday: 11:00 AM - 11:30 PM
+Kitchen Closes: 11:00 PM
+Last Order: 10:45 PM
+Weekend Brunch: Saturday & Sunday 10:00 AM - 3:00 PM
+
+Ambiance: Modern, family-friendly, multi-cuisine dining
+
+## 2. Core Menu Items
+(Prices in INR, include 18% GST)
+
+### NORTH INDIAN
+Paneer Butter Masala - ₹389
+- Soft paneer in rich tomato-cashew gravy
+- Spice Level: Medium | Jain: Yes
+
+Dal Makhani - ₹330
+- Signature black lentils slow-cooked 24 hours
+- Spice Level: Mild | Jain: Yes
+
+Butter Chicken - ₹413
+- Tender chicken in creamy tomato sauce
+- Spice Level: Mild | Non-Veg
+
+### SOUTH INDIAN  
+Masala Dosa - ₹212
+- Crispy rice crepe with spiced potato filling
+- Spice Level: Medium | Jain: Yes
+
+Hyderabadi Biryani - ₹531
+- Aromatic basmati rice with mutton and saffron
+- Spice Level: Medium-Hot | Non-Veg
+
+### CHINESE
+Hakka Noodles - ₹260
+- Stir-fried noodles with vegetables/chicken
+- Spice Level: Medium | Veg/Non-Veg options
+
+Chilli Paneer - ₹354
+- Indo-Chinese paneer with bell peppers
+- Spice Level: Hot | Jain: No (contains garlic)
+
+### ITALIAN
+Margherita Pizza - ₹496
+- Fresh mozzarella, tomato sauce, basil
+- Spice Level: None | Contains: Gluten, Dairy
+
+Chicken Alfredo Pasta - ₹531
+- Creamy white sauce pasta with grilled chicken
+- Spice Level: None | Non-Veg | Contains: Gluten, Dairy
+
+### BEVERAGES
+Masala Chai - ₹59
+- Traditional spiced tea with milk
+- Spice Level: Mild | Contains: Dairy
+
+Fresh Lime Soda - ₹94
+- Fresh lime with soda, salt/sweet
+- Spice Level: None | Vegan
+
+Mango Lassi - ₹142
+- Creamy yogurt drink with mango
+- Spice Level: None | Contains: Dairy
+
+### DESSERTS
+Gulab Jamun - ₹142
+- Soft milk dumplings in sugar syrup
+- Contains: Dairy, Gluten
+
+Ice Cream (Vanilla/Chocolate) - ₹118
+- Premium ice cream selection
+- Contains: Dairy
+
+## 3. Operational Details
+Reservations:
+- Recommended for groups 1-6 people
+- Large parties (7+): Transfer to manager
+- Advance booking up to 7 days
+- Same-day bookings until 6 PM
+
+Payment Methods:
+- Cash, Credit/Debit Cards
+- UPI (Google Pay, PhonePe, Paytm)
+- Digital wallets accepted
+- Minimum card transaction: ₹100
+
+Delivery & Takeaway:
+- Phone orders: Direct kitchen preparation
+- Delivery via Zomato, Swiggy, Food Panda
+- Takeaway ready in 15-25 minutes
+- 5% takeaway discount on orders ₹500+
+
+Special Services:
+- Birthday celebrations (complimentary cake for 6+ people)
+- Private dining room (up to 20 guests)
+- Corporate catering available
+- Wheelchair accessible
+
+## 4. Dietary Information
+Vegetarian: 70% of menu items
+Vegan: Available on request (ask manager)
+Jain Food: Special preparation available
+Gluten-Free: Rice dishes, most curries
+Allergen Info: All items clearly marked
+
+Common Allergens:
+- Dairy (marked on menu)
+- Gluten (wheat, flour items)
+- Nuts (cashews, almonds)
+- Soy (Chinese dishes)
+
+## 5. Quick FAQs
+Q: Do you have vegan options?
+A: Yes, we can customize dishes. Let me transfer to manager for detailed options.
+
+Q: Can you make food less spicy?
+A: Absolutely! We customize spice levels for all main courses.
+
+Q: What's the wait time on weekends?
+A: 15-30 minutes without reservation. Advance booking recommended.
+
+Q: Do you accept food delivery apps?
+A: Yes - Zomato, Swiggy, Food Panda. Wednesday special: 20% off online orders.
+
+Q: Can I bring my own cake?
+A: Yes, outside cakes allowed for celebrations.
+
+Q: Is parking available?
+A: Yes, valet parking available. Limited street parking nearby.
